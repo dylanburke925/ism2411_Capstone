@@ -1,4 +1,6 @@
-# Retail Data Analysis
+Video Presentation: https://youtu.be/x1WE6RR1-zA
+
+#Retail Data Analysis
 
 ## Project Overview
 For this project, I took a detail set from a retail setting that contained 5,000 records from their company. 
